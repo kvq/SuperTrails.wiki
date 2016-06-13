@@ -20,9 +20,9 @@ Plugin in development yet . 1 July planning release date .
 This things planned in paid version:
 * More modes
 * Default modes for trails
-* Advanced menus customiztion
+* Advanced menus customization
 * New Event trails
-* Trails transformation when player flying on elyta
+* Trails transformation when player flying on elytra
 * MultipleTrails BD Fix
 * Your own wings
 * Suggest something else
