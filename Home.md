@@ -10,4 +10,4 @@ I want to create paid version of SuperTrails with lots cool features . At least 
 Free version of SuperTrails will still have updates but rare . Paid version will  one or two updates in month but biggest . And also I should spent more time to test new update on bugs , glitches ect...
 
 **Your support**
-You can take a part in developing new SuperTrails ! Suggest any your ideas this so important because your ideas making plugin better . Ofcourse you can donate me if you want ^_^ . Or just write positive review for SuperTrils . 
+You can take a part in developing new SuperTrails ! Suggest any your ideas this so important because your ideas making plugin better . Ofcourse you can donate me if you want ^_^ . Or just leave positive review for SuperTrils . 
