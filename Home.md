@@ -13,7 +13,7 @@ Free version of SuperTrails will still have updates but rare . Paid version will
 You can take a part in developing new SuperTrails ! Suggest any your ideas this so important because your ideas making plugin better . Ofcourse you can donate me if you want (Link on plugin page) ^_^ . Or just leave positive review for SuperTrils . 
 
 **Release**
-Plugin in development yet . 1 July planning release date .
+Plugin in development yet . 1 July (+ Spigot moderation) planning release date .
 
 **TODO**
 
