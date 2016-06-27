@@ -25,5 +25,5 @@ This things planned in paid version:
 * Trails transformation when player flying on elytra (90% done)
 * MultipleTrails BD Fix
 * Your own wings (80% done)
-* New blocks trails
+* New block trails
 * Suggest something else
