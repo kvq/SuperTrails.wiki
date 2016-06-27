@@ -22,7 +22,8 @@ This things planned in paid version:
 * Default modes for trails (40% done)
 * Advanced menus customization
 * New Event trails (50% done)
-* Trails transformation when player flying on elytra
+* Trails transformation when player flying on elytra (90% done)
 * MultipleTrails BD Fix
 * Your own wings (80% done)
+* New blocks trails
 * Suggest something else
