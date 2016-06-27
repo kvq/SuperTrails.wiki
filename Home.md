@@ -19,8 +19,8 @@ Plugin in development yet . 1 July (+ Spigot moderation) planning release date .
 
 This things planned in paid version:
 * More modes
-* Default modes for trails (40% done)
-* Advanced menus customization
+* Default modes for trails (100% done)
+* Advanced menus customization (35% done)
 * New Event trails (50% done)
 * Trails transformation when player flying on elytra (90% done)
 * MultipleTrails BD Fix
