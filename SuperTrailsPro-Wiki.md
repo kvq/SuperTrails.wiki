@@ -12,6 +12,6 @@
 Patterns adds in similar way
 
 # How to add languages?
-Copy English.yml file then you need change those lines 
-LanguageID: 2 - Language Id must be unique
+Copy English.yml file, then you need change those lines <br/>
+LanguageID: 2 - Language Id must be unique <br/>
 LanguageName: English - Language name will be displayed in languages menu
